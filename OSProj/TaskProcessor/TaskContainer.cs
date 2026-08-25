@@ -247,5 +247,16 @@ namespace OSProj.TaskProcessor
       return res;
     }
 
+    public int GetTotalTaskCount()
+    {
+      return _mainTasksCollection.Count
+           + _waitingCollection.Count
+           + _suspendedCollection.Count
+           + _priority0Tasks.Count
+           + _priority1Tasks.Count
+           + _priority2Tasks.Count
+           + _priority3Tasks.Count;
+    }
+
   }
 }
